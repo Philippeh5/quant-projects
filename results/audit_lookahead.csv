@@ -1,0 +1,23 @@
+strategy,verdict,detail
+FullMax,biased,"chikou_span,exit_tag,exit_short"
+LongADXBB,no bias found,
+Maximum,no bias found,
+ScalpingStrategy,biased,"fractals_bullish,exit_tag,exit_short,fractals_bearish,enter_tag,exit_long"
+ShortRSIFilter,no bias found,
+Strategyn03,no bias found,
+TESTTEST,biased,"chikou_span,fractals_low,fractals_high"
+TestStrategy75,no bias found,
+AroonMACD2,not conclusive,no result (often: too few trades)
+FreqaiStrategy,not conclusive,no result (often: too few trades)
+HeikinAshiATRStrategy,no bias found,
+StrategyParfaite,not conclusive,no result (often: too few trades)
+StrategyParfaiteCopy,not conclusive,no result (often: too few trades)
+Strategyn01,biased,"chikou_span,fractals_high,fractals_low,exit_long"
+Strategyn02,not conclusive,no result (often: too few trades)
+Strategyn02Old,not finished,timeout
+Strategyn02Old2,not finished,timeout
+Strategyn02Old3,not conclusive,no result (often: too few trades)
+TestShort,not conclusive,no result (often: too few trades)
+TestStrategy,not conclusive,no result (often: too few trades)
+TestStrategySauvegarde,not conclusive,no result (often: too few trades)
+TestStrategySauvegardeCopie,no bias found,

@@ -1,0 +1,177 @@
+strategy,period,status,timeframe,trades,profit_pct,winrate_pct,drawdown_pct,error
+AroonMACD2,2025-11,ok,5m,608,-95.71,65.1,95.9,
+AroonMACD2,2026-01,ok,5m,797,-95.81,69.5,95.9,
+AroonMACD2,2026-02,ok,5m,840,-94.87,69.4,94.9,
+AroonMACD2,2026-04,ok,5m,889,-95.62,71.9,95.8,
+AroonMACD2,2026-06,ok,5m,875,-95.03,70.4,95.0,
+AroonMACD2,2026-07,ok,5m,924,-93.37,70.1,93.5,
+AroonMACD2,2026-09,ok,5m,858,-92.48,71.7,92.5,
+AroonMACD2,2026-10,ok,5m,914,-91.61,74.3,92.4,
+FreqaiStrategy,2025-11,error,5m,,,,,"2026-11-29 22:27:42,551 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-01,error,5m,,,,,"2026-11-29 22:27:47,930 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-02,error,5m,,,,,"2026-11-29 22:27:53,488 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-04,error,5m,,,,,"2026-11-29 22:27:59,053 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-06,error,5m,,,,,"2026-11-29 22:28:05,099 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-07,error,5m,,,,,"2026-11-29 22:28:08,801 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-09,error,5m,,,,,"2026-11-29 22:28:11,199 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FreqaiStrategy,2026-10,error,5m,,,,,"2026-11-29 22:28:14,574 - freqtrade - ERROR - freqAI is not enabled. Please enable it in your config to use this strategy."
+FullMax,2025-11,ok,5m,49,-22.16,49.0,22.8,
+FullMax,2026-01,ok,5m,99,-9.55,72.7,13.3,
+FullMax,2026-02,ok,5m,55,-10.19,65.5,11.5,
+FullMax,2026-04,ok,5m,85,-30.81,63.5,35.1,
+FullMax,2026-06,ok,5m,70,-12.36,70.0,13.9,
+FullMax,2026-07,ok,5m,113,-42.95,54.9,43.1,
+FullMax,2026-09,ok,5m,162,-21.84,67.3,21.8,
+FullMax,2026-10,ok,5m,62,-14.36,66.1,19.3,
+HeikinAshiATRStrategy,2025-11,ok,1m,12,1.62,100.0,0.0,
+HeikinAshiATRStrategy,2026-01,ok,1m,11,1.18,100.0,0.0,
+HeikinAshiATRStrategy,2026-02,ok,1m,8,0.92,100.0,0.0,
+HeikinAshiATRStrategy,2026-04,ok,1m,21,1.51,95.2,0.8,
+HeikinAshiATRStrategy,2026-06,ok,1m,6,0.68,100.0,0.0,
+HeikinAshiATRStrategy,2026-07,ok,1m,12,1.04,91.7,0.4,
+HeikinAshiATRStrategy,2026-09,ok,1m,26,-0.14,92.3,3.0,
+HeikinAshiATRStrategy,2026-10,ok,1m,3,-1.76,33.3,1.8,
+LongADXBB,2025-11,ok,1h,44,-1.61,79.5,4.6,
+LongADXBB,2026-01,ok,1h,51,-10.51,64.7,13.3,
+LongADXBB,2026-02,ok,1h,64,3.48,85.9,5.0,
+LongADXBB,2026-04,ok,1h,13,-1.32,76.9,2.0,
+LongADXBB,2026-06,ok,1h,89,3.12,84.3,3.8,
+LongADXBB,2026-07,ok,1h,14,1.23,85.7,0.9,
+LongADXBB,2026-09,ok,1h,23,1.29,87.0,1.3,
+LongADXBB,2026-10,ok,1h,53,2.66,84.9,3.8,
+Maximum,2025-11,ok,5m,671,-43.33,73.8,45.7,
+Maximum,2026-01,ok,5m,608,-46.41,71.9,50.5,
+Maximum,2026-02,ok,5m,652,-33.73,75.0,36.8,
+Maximum,2026-04,ok,5m,541,-25.19,76.7,32.3,
+Maximum,2026-06,ok,5m,619,-74.46,62.5,74.5,
+Maximum,2026-07,ok,5m,501,-26.37,74.9,27.1,
+Maximum,2026-09,ok,5m,652,-46.92,71.2,47.9,
+Maximum,2026-10,ok,5m,612,-52.82,70.3,56.2,
+ScalpingStrategy,2025-11,ok,1m,668,-80.83,31.9,81.2,
+ScalpingStrategy,2026-01,ok,1m,842,-79.46,37.6,80.5,
+ScalpingStrategy,2026-02,ok,1m,761,-83.99,31.7,84.0,
+ScalpingStrategy,2026-04,ok,1m,683,-68.29,40.6,68.7,
+ScalpingStrategy,2026-06,ok,1m,736,-80.45,34.9,81.0,
+ScalpingStrategy,2026-07,ok,1m,786,-67.05,43.4,67.2,
+ScalpingStrategy,2026-09,ok,1m,736,-68.51,40.2,68.8,
+ScalpingStrategy,2026-10,ok,1m,832,-73.99,36.3,74.0,
+ShortRSIFilter,2025-11,ok,1h,498,0.33,83.1,17.7,
+ShortRSIFilter,2026-01,ok,1h,415,-6.55,80.0,23.8,
+ShortRSIFilter,2026-02,ok,1h,425,0.83,83.5,14.3,
+ShortRSIFilter,2026-04,ok,1h,195,-9.76,76.4,14.7,
+ShortRSIFilter,2026-06,ok,1h,502,5.83,82.9,18.7,
+ShortRSIFilter,2026-07,ok,1h,201,-10.72,77.1,12.9,
+ShortRSIFilter,2026-09,ok,1h,350,-29.63,73.7,31.2,
+ShortRSIFilter,2026-10,ok,1h,389,-1.61,81.5,11.2,
+StrategyParfaite,2025-11,ok,1m,480,70.93,81.0,40.3,
+StrategyParfaite,2026-01,ok,1m,442,-56.02,75.3,73.6,
+StrategyParfaite,2026-02,ok,1m,401,34.09,78.6,51.8,
+StrategyParfaite,2026-04,ok,1m,392,-36.41,74.7,56.0,
+StrategyParfaite,2026-06,ok,1m,488,49.21,77.5,18.3,
+StrategyParfaite,2026-07,ok,1m,375,-16.06,74.4,35.1,
+StrategyParfaite,2026-09,ok,1m,274,-95.43,66.1,95.7,
+StrategyParfaite,2026-10,ok,1m,467,111.21,78.6,37.9,
+StrategyParfaiteCopy,2025-11,error,1m,,,,,"2026-11-29 22:35:43,973 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-01,error,1m,,,,,"2026-11-29 22:35:48,514 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-02,error,1m,,,,,"2026-11-29 22:35:53,402 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-04,error,1m,,,,,"2026-11-29 22:35:56,169 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-06,error,1m,,,,,"2026-11-29 22:35:58,480 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-07,error,1m,,,,,"2026-11-29 22:36:01,096 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-09,error,1m,,,,,"2026-11-29 22:36:03,104 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+StrategyParfaiteCopy,2026-10,error,1m,,,,,"2026-11-29 22:36:06,717 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+Strategyn01,2025-11,ok,1m,2,-0.33,50.0,0.4,
+Strategyn01,2026-01,ok,1m,3,-0.21,66.7,0.4,
+Strategyn01,2026-02,ok,1m,5,-0.28,80.0,0.4,
+Strategyn01,2026-04,ok,1m,2,0.19,100.0,0.0,
+Strategyn01,2026-06,ok,1m,2,0.21,100.0,0.0,
+Strategyn01,2026-07,ok,1m,6,0.48,100.0,0.0,
+Strategyn01,2026-09,ok,1m,13,0.73,92.3,0.4,
+Strategyn01,2026-10,ok,1m,2,0.06,100.0,0.0,
+Strategyn02,2025-11,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-01,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-02,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-04,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-06,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-07,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-09,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02,2026-10,error,5m,,,,,TypeError: Invalid comparison between dtype=str and int
+Strategyn02Old,2025-11,ok,5m,794,-95.71,0.0,95.7,
+Strategyn02Old,2026-01,ok,5m,795,-95.72,0.1,95.7,
+Strategyn02Old,2026-02,ok,5m,788,-95.72,0.0,95.7,
+Strategyn02Old,2026-04,ok,5m,797,-95.73,0.0,95.7,
+Strategyn02Old,2026-06,ok,5m,841,-95.71,0.0,95.7,
+Strategyn02Old,2026-07,ok,5m,797,-95.71,0.4,95.7,
+Strategyn02Old,2026-09,ok,5m,791,-95.73,0.1,95.7,
+Strategyn02Old,2026-10,ok,5m,796,-95.71,0.0,95.7,
+Strategyn02Old2,2025-11,ok,5m,794,-95.71,0.0,95.7,
+Strategyn02Old2,2026-01,ok,5m,795,-95.72,0.1,95.7,
+Strategyn02Old2,2026-02,ok,5m,788,-95.72,0.0,95.7,
+Strategyn02Old2,2026-04,ok,5m,797,-95.73,0.0,95.7,
+Strategyn02Old2,2026-06,ok,5m,841,-95.71,0.0,95.7,
+Strategyn02Old2,2026-07,ok,5m,797,-95.71,0.4,95.7,
+Strategyn02Old2,2026-09,ok,5m,787,-95.73,0.1,95.7,
+Strategyn02Old2,2026-10,ok,5m,796,-95.71,0.0,95.7,
+Strategyn02Old3,2025-11,ok,5m,796,-95.94,67.1,96.1,
+Strategyn02Old3,2026-01,ok,5m,1115,-95.84,71.6,96.1,
+Strategyn02Old3,2026-02,ok,5m,912,-95.81,68.2,95.8,
+Strategyn02Old3,2026-04,ok,5m,827,-95.71,68.0,95.7,
+Strategyn02Old3,2026-06,ok,5m,789,-96.0,66.2,96.1,
+Strategyn02Old3,2026-07,ok,5m,1031,-95.85,68.4,95.9,
+Strategyn02Old3,2026-09,ok,5m,970,-95.79,68.6,95.8,
+Strategyn02Old3,2026-10,ok,5m,1043,-95.95,72.5,96.0,
+Strategyn03,2025-11,ok,3m,414,-37.15,74.6,40.7,
+Strategyn03,2026-01,ok,3m,281,-66.77,61.9,71.4,
+Strategyn03,2026-02,ok,3m,249,0.35,74.7,26.3,
+Strategyn03,2026-04,ok,3m,91,-34.63,62.6,34.8,
+Strategyn03,2026-06,ok,3m,371,-71.23,63.9,77.7,
+Strategyn03,2026-07,ok,3m,162,-48.43,51.2,55.3,
+Strategyn03,2026-09,ok,3m,287,-43.57,71.8,45.9,
+Strategyn03,2026-10,ok,3m,250,-46.08,68.8,48.5,
+TESTTEST,2025-11,ok,5m,158,-42.52,69.0,45.0,
+TESTTEST,2026-01,ok,5m,154,-49.26,64.3,49.5,
+TESTTEST,2026-02,ok,5m,170,-26.38,72.4,33.5,
+TESTTEST,2026-04,ok,5m,191,-42.1,64.9,44.8,
+TESTTEST,2026-06,ok,5m,144,-46.52,61.8,48.0,
+TESTTEST,2026-07,ok,5m,193,-42.05,65.3,42.1,
+TESTTEST,2026-09,ok,5m,144,-40.43,66.7,41.9,
+TESTTEST,2026-10,ok,5m,182,-49.7,66.5,50.8,
+TestShort,2025-11,error,1m,,,,,"2026-11-29 23:10:59,809 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-01,error,1m,,,,,"2026-11-29 23:11:04,938 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-02,error,1m,,,,,"2026-11-29 23:11:11,446 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-04,error,1m,,,,,"2026-11-29 23:11:13,113 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-06,error,1m,,,,,"2026-11-29 23:11:16,090 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-07,error,1m,,,,,"2026-11-29 23:11:17,693 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-09,error,1m,,,,,"2026-11-29 23:11:20,693 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestShort,2026-10,error,1m,,,,,"2026-11-29 23:11:22,442 - freqtrade - ERROR - Cannot determine parameter space for condition_minimum."
+TestStrategy,2025-11,error,1m,,,,,"2026-11-29 23:11:24,308 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-01,error,1m,,,,,"2026-11-29 23:11:26,421 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-02,error,1m,,,,,"2026-11-29 23:11:28,255 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-04,error,1m,,,,,"2026-11-29 23:11:30,355 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-06,error,1m,,,,,"2026-11-29 23:11:32,330 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-07,error,1m,,,,,"2026-11-29 23:11:34,214 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-09,error,1m,,,,,"2026-11-29 23:11:36,500 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy,2026-10,error,1m,,,,,"2026-11-29 23:11:38,198 - freqtrade - ERROR - Configuration error: The config trailing_stop_positive_offset needs to be greater than trailing_stop_positive in your config."
+TestStrategy75,2025-11,ok,1m,59,-4.67,50.8,5.4,
+TestStrategy75,2026-01,ok,1m,65,-2.11,53.8,4.5,
+TestStrategy75,2026-02,ok,1m,72,-5.86,43.1,6.7,
+TestStrategy75,2026-04,ok,1m,40,-1.54,50.0,1.5,
+TestStrategy75,2026-06,ok,1m,66,-7.65,39.4,8.2,
+TestStrategy75,2026-07,ok,1m,59,-4.15,40.7,5.0,
+TestStrategy75,2026-09,ok,1m,44,-3.82,47.7,4.4,
+TestStrategy75,2026-10,ok,1m,87,-2.13,56.3,4.9,
+TestStrategySauvegarde,2025-11,ok,1m,71,-5.92,42.3,5.9,
+TestStrategySauvegarde,2026-01,ok,1m,89,-8.66,34.8,8.7,
+TestStrategySauvegarde,2026-02,ok,1m,120,-12.1,34.2,12.1,
+TestStrategySauvegarde,2026-04,ok,1m,151,-10.57,40.4,11.2,
+TestStrategySauvegarde,2026-06,ok,1m,108,-8.3,40.7,8.3,
+TestStrategySauvegarde,2026-07,ok,1m,112,-8.09,35.7,8.5,
+TestStrategySauvegarde,2026-09,ok,1m,154,-6.54,53.2,7.1,
+TestStrategySauvegarde,2026-10,ok,1m,74,-4.83,44.6,5.1,
+TestStrategySauvegardeCopie,2025-11,ok,1m,10,-12.45,20.0,13.0,
+TestStrategySauvegardeCopie,2026-01,ok,1m,19,0.81,57.9,4.9,
+TestStrategySauvegardeCopie,2026-02,ok,1m,5,-2.95,40.0,2.9,
+TestStrategySauvegardeCopie,2026-04,ok,1m,10,-8.52,40.0,8.5,
+TestStrategySauvegardeCopie,2026-06,ok,1m,5,-1.37,40.0,2.8,
+TestStrategySauvegardeCopie,2026-07,ok,1m,17,-11.23,41.2,12.6,
+TestStrategySauvegardeCopie,2026-09,ok,1m,17,-12.52,35.3,12.5,
+TestStrategySauvegardeCopie,2026-10,ok,1m,7,-2.09,42.9,3.3,
