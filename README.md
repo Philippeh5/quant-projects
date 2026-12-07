@@ -1,3 +1,5 @@
+> **Moved.** This research is now part of [backproof](https://github.com/Philippeh5/backproof): [what was measured](https://github.com/Philippeh5/backproof/blob/main/docs/research.md) and [the Freqtrade code](https://github.com/Philippeh5/backproof/tree/main/research). This repository is archived.
+
 # Quantitative finance projects
 
 Pricing, backtesting, overfitting, market regimes, machine learning models and trading strategies, in one place.
